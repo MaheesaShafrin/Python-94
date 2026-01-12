@@ -1,0 +1,2 @@
+# Python-94
+Write a Python program to find the number of notes (Sample of notes: 10, 20, 50, 100, 200 and 500 )
